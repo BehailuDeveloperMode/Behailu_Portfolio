@@ -36,9 +36,9 @@ Want a visual overview of my projects?
 
 If you're interested in collaborating, have feedback, or would like a copy of my resume, feel free to reach out:
 
-- 📧 Email: tbehailu0382@gmail.com  
-- 📞 Phone: (916) 545-5132  
-- 💼 LinkedIn: *(www.linkedin.com/in/behailu-tessema0308)*
+- 📧 **Email:** [behailu@developermode.dev](mailto:behailu@developermode.dev)
+- 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/behailu)
+- 🌐 **Portfolio:** [behailu.developermode.dev](https://www.developermode.dev)
 
 Thank you again for visiting — I look forward to connecting and potentially working together!
 
