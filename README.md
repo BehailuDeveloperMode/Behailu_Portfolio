@@ -39,7 +39,7 @@ Explore all my repositories on GitHub:
 
 Want a visual overview of my projects?
 
-🌐 [portfolio.developermode.dev](https://portfolio.developermode.dev)
+🌐 [behailu.developermode.dev](https://www.developermode.dev)
 
 ---
 
