@@ -24,6 +24,17 @@ I'm also exploring the use of **AI tools and techniques** to enhance data unders
 
 ---
 
+## 📚 My Projects
+
+Explore all my repositories on GitHub:  
+👉 [github.com/BehailuDeveloperMode](https://github.com/BehailuDeveloperMode?tab=repositories)
+
+**Featured Work:**
+- 🏢 **DW_FamilyFinance** – Enterprise SQL Server Data Warehouse with 126+ DAX measures, Star Schema design, and automated SSIS ETL pipelines for real-world financial analytics
+- 📊 Additional projects in AI-driven analytics, data transformation, and business intelligence solutions
+
+---
+
 ## 🌐 Portfolio Website
 
 Want a visual overview of my projects?
